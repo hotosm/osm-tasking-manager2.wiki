@@ -1,0 +1,1 @@
+Welcome to the osm-tasking-manager2 wiki!
