@@ -1,1 +1,85 @@
-[] something
+List of the features of v1.
+
+## Main page (unauthenticated)
+* Login button
+* Take the tour
+
+## Main page (authenticated)
+* Logout button
+* Search field
+* All/Featured/My jobs filter
+
+### Job list
+* Title
+* Short description
+* Author name
+* Last updated
+* Situation map
+* List of currently active users
+* Percent done
+
+## Job page
+* Long description
+* Instructions
+* Situation map
+
+### Instructions tab
+* Link to imagery
+
+### Task tab
+* "Pick a task randomly" button
+* "Validate" a task link
+* Links to editors
+* export as .osm
+* export as .gx
+* "Task lock" button
+* Split
+* Clear selection
+* Extra instructions
+* Time left counter
+* Unlock button
+* Mark as done
+* History
+* OSM changesets link
+* User name with hover showing tiles on map
+
+### Users tab
+* list of contributors
+* link to user page
+* User name with hover showing tiles on map
+
+### Stats tab
+* chart
+
+### Map
+* Humanitarian layer background
+* Number of tasks: total/done/validated/worked on
+
+## Users page
+* list of users
+* link to edit user page
+* different bullet for admins
+* Search field
+* creation of user not already in db
+
+## User page
+* Link to edit user page
+* Link to OSM Profile page
+* List of jobs the user helped in
+
+## Admin page
+* Manage users button
+* Manage licenses button
+
+## Licenses page
+* List of licenses
+* Link to edit license page
+* Create new license button
+
+## License edit/create page
+
+## Services
+* Auto unlock
+
+## Misc
+* Feedback button
