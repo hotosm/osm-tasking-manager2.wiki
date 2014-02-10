@@ -33,6 +33,7 @@ List of the features of v1.
 * "Pick a task randomly" button
 * "Validate" a task link
 * Links to editors
+* iD integration (gpx and custom background)
 * export as .osm
 * export as .gx
 * "Task lock" button
