@@ -17,6 +17,9 @@ List of the features of v1.
 * Situation map
 * List of currently active users
 * Percent done
+* Mark as featured link
+* Archive link
+* Edit link
 
 ## Job page
 * Long description
@@ -78,8 +81,27 @@ List of the features of v1.
 
 ## License edit/create page
 
+## Job create page
+* OSM relation id field
+* Draw yourself control
+* Zoom level chooser
+* Number of tiles estimation
+
+## Job edit page
+* Markdown support
+* Preview
+* Imagery + license
+* JOSM Preset
+* Private job
+* Per task instruction (extra instructions)
+
+## Private jobs
+* Ability to manage the list of users allowed
+
 ## Services
 * Auto unlock
+* Export Job to shapefile
 
 ## Misc
 * Feedback button
+* Per job tags management
