@@ -99,10 +99,8 @@ List of the features of v1.
 ## Private jobs
 * Ability to manage the list of users allowed
 
-## Services
+## Misc
 * Auto unlock
 * Export Job to shapefile
-
-## Misc
 * Feedback button
 * Per job tags management
