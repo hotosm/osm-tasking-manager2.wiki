@@ -1,30 +1,32 @@
 List of the features of v1.
 
+*~~Features already implemented in v2~~ (to be completed)*
+
 ## Main page (unauthenticated)
-* Login button
+* ~~Login button~~
 * Take the tour
 
 ## Main page (authenticated)
-* Logout button
+* ~~Logout button~~
 * Search field
 * All/Featured/My jobs filter
 
 ### Job list
-* Title
-* Short description
-* Author name
-* Last updated
-* Situation map
+* ~~Title~~
+* ~~Short description~~
+* ~~Author name~~
+* ~~Last updated~~
+* ~~Situation map~~
 * List of currently active users
-* Percent done
+* ~~Percent done~~
 * Mark as featured link
 * Archive link
 * Edit link
 
 ## Job page
-* Long description
+* ~~Long description~~
 * Instructions
-* Situation map
+* ~~Situation map~~
 
 ### Instructions tab
 * Link to imagery
@@ -32,18 +34,18 @@ List of the features of v1.
 ### Task tab
 * "Pick a task randomly" button
 * "Validate" a task link
-* Links to editors
+* ~~Links to editors~~
 * iD integration (gpx and custom background)
-* export as .osm
-* export as .gx
+* ~~export as .osm~~
+* ~~xport as .gpx~~
 * "Task lock" button
-* Split
+* ~~Split~~
 * Clear selection
 * Extra instructions
 * Time left counter
 * Unlock button
 * Mark as done
-* History
+* ~~History~~
 * OSM changesets link
 * User name with hover showing tiles on map
 
@@ -60,9 +62,9 @@ List of the features of v1.
 * Number of tasks: total/done/validated/worked on
 
 ## Users page
-* list of users
-* link to edit user page
-* different bullet for admins
+* ~~list of users~~
+* ~~link to edit user page~~
+* ~~different bullet for admins~~
 * Search field
 * creation of user not already in db
 
@@ -76,22 +78,22 @@ List of the features of v1.
 * Manage licenses button
 
 ## Licenses page
-* List of licenses
-* Link to edit license page
-* Create new license button
+* ~~List of licenses~~
+* ~~Link to edit license page~~
+* ~~Create new license button~~
 
 ## License edit/create page
 
 ## Job create page
 * OSM relation id field
-* Draw yourself control
-* Zoom level chooser
+* ~~Draw yourself control~~
+* ~~Zoom level chooser~~
 * Number of tiles estimation
 
 ## Job edit page
-* Markdown support
-* Preview
-* Imagery + license
+* ~~Markdown support~~
+* ~~Preview~~
+* ~~Imagery + license~~
 * JOSM Preset
 * Private job
 * Per task instruction (extra instructions)
