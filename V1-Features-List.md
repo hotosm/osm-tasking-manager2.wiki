@@ -9,10 +9,14 @@ Keys:
 * ~~Login button~~
 * *Take the tour*
 
+*1.5d*
+
 ## Main page (authenticated)
 * ~~Logout button~~
 * *Search field*
 * *All/Featured/My jobs filter*
+
+*1.5d*
 
 ### Job list
 * ~~Title~~
@@ -137,5 +141,5 @@ Keys:
 * *Feedback button*
 * *Per job tags management*
 
-*0.5d*
+**0.5d**
 *1d*
