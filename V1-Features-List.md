@@ -64,7 +64,7 @@ Keys:
 * **OSM changesets link**
 * *User name with hover showing tiles on map*
 
-**2d**
+**3d**
 *1d*
 
 ### Users tab
