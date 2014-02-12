@@ -26,13 +26,19 @@ Keys:
 * *Archive link*
 * **Edit link**
 
+**0.5 day**
+*0.5 day*
+
 ## Job page
 * ~~Long description~~
-* Instructions
+* **Instructions**
 * ~~Situation map~~
+* **Layout**
+
+**2d**
 
 ### Instructions tab
-* Link to imagery
+* **Link to imagery**
 
 ### Task tab
 * **"Pick a task randomly" button**
@@ -52,17 +58,27 @@ Keys:
 * **OSM changesets link**
 * *User name with hover showing tiles on map*
 
+**2d**
+*1d*
+
 ### Users tab
 * **list of contributors**
 * **link to user page**
 * *User name with hover showing tiles on map*
 
+**1d**
+*0.5d*
+
 ### Stats tab
-* chart
+* *chart*
+
+*1d*
 
 ### Map
 * **Humanitarian layer background**
 * **Number of tasks: total/done/validated/worked on**
+
+**1d**
 
 ## Users page
 * ~~list of users~~
@@ -71,14 +87,19 @@ Keys:
 * *Search field*
 * *creation of user not already in db*
 
+*1d*
+
 ## User page
 * **Link to edit user page**
 * **Link to OSM Profile page**
-* *List of jobs the user helped in*
+* **List of jobs the user helped in**
+
+**1d**
 
 ## Admin page
 * **Manage users button**
 * **Manage licenses button**
+**1d**
 
 ## Licenses page
 * ~~List of licenses~~
@@ -93,6 +114,8 @@ Keys:
 * ~~Zoom level chooser~~
 * *Number of tiles estimation*
 
+*1d*
+
 ## Job edit page
 * ~~Markdown support~~
 * ~~Preview~~
@@ -101,11 +124,18 @@ Keys:
 * **Private job**
 * **Per task instruction (extra instructions)**
 
+**1.5d**
+
 ## Private jobs
 * **Ability to manage the list of users allowed**
+
+**1d**
 
 ## Misc
 * **Auto unlock**
 * *Export Job to shapefile*
 * *Feedback button*
 * *Per job tags management*
+
+*0.5d*
+*1d*
