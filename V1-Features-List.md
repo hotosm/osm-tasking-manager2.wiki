@@ -1,6 +1,9 @@
 List of the features of v1.
 
-*~~Features already implemented in v2~~ (to be completed)*
+Keys:
+* ~~Features already implemented in v2~~ (to be completed)*
+* **Features essential for a switch to v2**
+* *Nice-to-have features*
 
 ## Main page (unauthenticated)
 * ~~Login button~~
