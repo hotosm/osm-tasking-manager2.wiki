@@ -44,6 +44,8 @@ Keys:
 ### Instructions tab
 * **Link to imagery**
 
+**0.5d**
+
 ### Task tab
 * **"Pick a task randomly" button**
 * **"Validate" a task link**
