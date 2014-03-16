@@ -47,18 +47,18 @@ Keys:
 **0.5d**
 
 ### Task tab
-* **"Pick a task randomly" button**
+* ~~"Pick a task randomly" button~~
 * **"Validate" a task link**
 * ~~Links to editors~~
 * **iD integration (gpx and custom background)**
 * ~~export as .osm~~
 * ~~xport as .gpx~~
-* **"Task lock" button**
+* ~~"Task lock" button~~
 * ~~Split~~
 * **Clear selection**
 * **Extra instructions**
 * **Time left counter**
-* **Unlock button**
+* ~~Unlock button~~
 * **Mark as done**
 * ~~History~~
 * **OSM changesets link**
@@ -139,7 +139,7 @@ Keys:
 **1d**
 
 ## Misc
-* **Auto unlock**
+* **Auto unlock** - to merge: https://github.com/pgiraud/osm-tasking-manager2/pull/30
 * *Export Job to shapefile*
 * *Feedback button*
 * *Per job tags management*
