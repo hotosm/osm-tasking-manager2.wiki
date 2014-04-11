@@ -28,48 +28,48 @@ Keys:
 * ~~Percent done~~
 * **Mark as featured link**
 * *Archive link*
-* **Edit link**
+* ~~**Edit link** (moved to project's page)~~
 
 **0.5 day**
 *0.5 day*
 
 ## Job page
 * ~~Long description~~
-* **Instructions**
+* ~~**Instructions**~~
 * ~~Situation map~~
-* **Layout**
+* ~~**Layout**~~
 
 **2d**
 
 ### Instructions tab
-* **Link to imagery**
+* ~~**Link to imagery**~~
 
 **0.5d**
 
 ### Task tab
 * ~~"Pick a task randomly" button~~
-* **"Validate" a task link**
+* ~~**"Validate" a task link**~~
 * ~~Links to editors~~
-* **iD integration (gpx and custom background)**
+* ~~**iD integration (gpx and custom background)**~~
 * ~~export as .osm~~
 * ~~xport as .gpx~~
 * ~~"Task lock" button~~
 * ~~Split~~
-* **Clear selection**
-* **Extra instructions**
-* **Time left counter**
+* ~~**Clear selection**~~
+* ~~**Extra instructions**~~
+* ~~**Time left counter**~~
 * ~~Unlock button~~
-* **Mark as done**
+* ~~**Mark as done**~~
 * ~~History~~
-* **OSM changesets link**
+* ~~**OSM changesets link**~~
 * *User name with hover showing tiles on map*
 
 **3d**
 *1d*
 
 ### Users tab
-* **list of contributors**
-* **link to user page**
+* ~~**list of contributors**~~
+* ~~**link to user page**~~
 * *User name with hover showing tiles on map*
 
 **1d**
@@ -81,7 +81,7 @@ Keys:
 *1d*
 
 ### Map
-* **Humanitarian layer background**
+* ~~**Humanitarian layer background**~~
 * **Number of tasks: total/done/validated/worked on**
 
 **1d**
@@ -96,15 +96,15 @@ Keys:
 *1d*
 
 ## User page
-* **Link to edit user page**
-* **Link to OSM Profile page**
-* **List of jobs the user helped in**
+* ~~**Link to edit user page**~~
+* ~~**Link to OSM Profile page**~~
+* ~~**List of jobs the user helped in**~~
 
 **1d**
 
-## Admin page
-* **Manage users button**
-* **Manage licenses button**
+## Admin page -> moved to user menu
+* ~~**Manage users button**~~
+* ~~**Manage licenses button**~~
 
 **1d**
 
@@ -128,18 +128,18 @@ Keys:
 * ~~Preview~~
 * ~~Imagery + license~~
 * **JOSM Preset**
-* **Private job**
-* **Per task instruction (extra instructions)**
+* ~~**Private job**~~
+* ~~**Per task instruction (extra instructions)**~~
 
 **1.5d**
 
 ## Private jobs
-* **Ability to manage the list of users allowed**
+* ~~**Ability to manage the list of users allowed**~~
 
 **1d**
 
 ## Misc
-* **Auto unlock** - to merge: https://github.com/pgiraud/osm-tasking-manager2/pull/30
+* ~~**Auto unlock** - to merge: https://github.com/pgiraud/osm-tasking-manager2/pull/30~~
 * *Export Job to shapefile*
 * *Feedback button*
 * *Per job tags management*
