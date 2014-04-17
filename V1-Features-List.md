@@ -13,8 +13,8 @@ Keys:
 
 ## Main page (authenticated)
 * ~~Logout button~~
-* *Search field*
-* *All/Featured/My jobs filter*
+* ~~*Search field*~~
+* ~~*All/Featured/My jobs filter*~~
 
 *1.5d*
 
@@ -26,7 +26,7 @@ Keys:
 * ~~Situation map~~
 * *List of currently active users*
 * ~~Percent done~~
-* **Mark as featured link**
+* ~~**Mark as featured link** (replaced by priorities)~~
 * *Archive link*
 * ~~**Edit link** (moved to project's page)~~
 
