@@ -76,7 +76,7 @@ Keys:
 *0.5d*
 
 ### Stats tab
-* *chart*
+* ~~*chart*~~
 
 *1d*
 
