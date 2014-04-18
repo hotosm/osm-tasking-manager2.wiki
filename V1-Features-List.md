@@ -82,7 +82,7 @@ Keys:
 
 ### Map
 * ~~**Humanitarian layer background**~~
-* **Number of tasks: total/done/validated/worked on**
+* ~~**Number of tasks: total/done/validated/worked on** -> we now have a map legend (numbers are not really relevant we could a %done/validated instead)~~
 
 **1d**
 
@@ -127,7 +127,7 @@ Keys:
 * ~~Markdown support~~
 * ~~Preview~~
 * ~~Imagery + license~~
-* **JOSM Preset**
+* ~~**JOSM Preset**~~
 * ~~**Private job**~~
 * ~~**Per task instruction (extra instructions)**~~
 
