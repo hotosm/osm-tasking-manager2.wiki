@@ -1,8 +1,6 @@
-**/!\ work in progress
-The ~~strikethrough~~ items are not implemented yet.
-**
+<b> /!\ work in progress. The ~~strikethrough~~ items are not implemented yet.</b>
 
-This page describe the API for the Tasking Manager.
+This page describes the API for the Tasking Manager.
 
 # General Information
 
@@ -14,31 +12,19 @@ This API is based on the ideas of the RESTful API.
 
 Returns the list of projects.
 
-#### Response
-
 ...
 
-### Read: ~~GET /project/{id}.json~~
+### Read: ~~GET /project/{project}.json~~
 
 Return the properties for a project for the given id.
 
-#### Parameters
-
-**id**: The id of the project
-
-#### Response
-
 ...
 
-### Read: GET /project/{id}/tasks.json
+## Tasks
+
+### Read: GET /project/{project}/tasks.json
 
 Returns the list of tasks for a project.
-
-#### Parameters
-
-**id**: The id of the project
-
-#### Response
 
 ``` javascript
 {
@@ -82,3 +68,8 @@ Returns the list of tasks for a project.
   - 3: validated,
   - -1: removed.
  - locked: tells whether the task is currently locked or not.
+
+### Read: GET /project/{project}/task/{task}.json
+
+Returns the details informations about a task.
+
