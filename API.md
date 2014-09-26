@@ -8,7 +8,7 @@ This API is based on the ideas of the RESTful API.
 
 ## Projects
 
-~~### Read: GET /project.json~~
+###~~ Read: GET /project.json~~
 
 Returns the list of projects.
 
