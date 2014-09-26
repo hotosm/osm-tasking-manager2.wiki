@@ -69,7 +69,7 @@ Returns the list of tasks for a project.
   - -1: removed.
  - locked: tells whether the task is currently locked or not.
 
-### Read: GET /project/{project}/task/{task}.json
+### Read: ~~GET /project/{project}/task/{task}.json~~
 
 Returns the details informations about a task.
 
