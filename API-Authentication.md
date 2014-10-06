@@ -16,7 +16,7 @@ Roles:
 
 * TM = Tasking Manager
 * TM Admin = the person who administrates TM
-* App = the web application based on the TM API
+* App = the 3rd-party web application based on the TM API
 * App Admin = the person who administrates App
 
 Workflow:
