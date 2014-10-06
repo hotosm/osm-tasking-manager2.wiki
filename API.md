@@ -14,7 +14,7 @@ This API is based on the ideas of the RESTful API.
 
 Returns the list of projects.
 
-``` javascript
+``` json
 {
     "type": "FeatureCollection",
     "features": [{
@@ -35,7 +35,8 @@ Returns the list of projects.
             "short_description": "The short description"
         }
     }, {
-    [...]
+        [...]
+    }]
 }
 ```
 
@@ -59,7 +60,7 @@ Return the properties for a project for the given id.
 
 Returns the list of tasks for a project.
 
-``` javascript
+``` json
 {
     "type": "FeatureCollection",
     "features": [{
@@ -87,7 +88,8 @@ Returns the list of tasks for a project.
             "zoom": 17
         }
     }, {
-    [...]
+        [...]
+    }]
 }
 ```
 
