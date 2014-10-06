@@ -14,7 +14,7 @@ One way to solve the problem involves using HTTP Basic with tokens.
 
 Roles:
 
-* TM = Tasking Manager Application
+* TM = Tasking Manager
 * TM Admin = the person who administrates TM
 * App = the web application based on the TM API
 * App Admin = the person who administrates App
