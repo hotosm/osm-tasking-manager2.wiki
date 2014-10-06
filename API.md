@@ -70,7 +70,6 @@ Return the properties for a project for the given id.
     }
 }
 ```
-...
 
 # Tasks
 
