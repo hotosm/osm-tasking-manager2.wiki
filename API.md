@@ -6,27 +6,23 @@ This page describes the API for the Tasking Manager.
 
 This API is based on the ideas of the RESTful API.
 
-## Projects
+# Projects
 
-### ~~Read: GET /project.json~~
+## ~~Read: GET /project.json~~
 
 Returns the list of projects.
 
 ...
 
-***
-
-### Read: ~~GET /project/{project}.json~~
+## Read: ~~GET /project/{project}.json~~
 
 Return the properties for a project for the given id.
 
 ...
 
-***
+# Tasks
 
-## Tasks
-
-### Read: GET /project/{project}/tasks.json
+## Read: GET /project/{project}/tasks.json
 
 Returns the list of tasks for a project.
 
@@ -62,7 +58,7 @@ Returns the list of tasks for a project.
 }
 ```
 
-#### Notes
+### Notes
  
  - x, y and zoom: the position of the task is in a mercator grid. May not be available if the task is an arbitrary polygon.
  - state: the current state of the task.
@@ -73,7 +69,7 @@ Returns the list of tasks for a project.
   - -1: removed.
  - locked: tells whether the task is currently locked or not.
 
-### Read: ~~GET /project/{project}/task/{task}.json~~
+## Read: ~~GET /project/{project}/task/{task}.json~~
 
 Returns the details informations about a task.
 
