@@ -15,29 +15,15 @@ This API is based on the ideas of the RESTful API.
 Returns the list of projects.
 
 ``` json
-{
-    "type": "FeatureCollection",
-    "features": [{
-        "geometry": {
-            "type": "MultiPolygon",
-            "coordinates": [
-                [
-                    [
-                        [[[[-10.716800237592842, 6.249249636476994], [-10.716388083559112, 6.251156960592158], [...], [-10.716800237592842, 6.249249636476994]]]]
-                    ]
-                ]
-            ]
-        },
-        "type": "Feature",
-        "id": 53,
-        "properties": {
-            "name": "The project name",
-            "short_description": "The short description"
-        }
-    }, {
-        [...]
-    }]
-}
+[{
+    "id": 53,
+    "name": "Name of the project",
+    "short_description": "Short description",
+    "created": "2014-10-06 13:06:05.130285Z",
+    "author_id": 2159
+}, {
+    ...
+}]
 ```
 
 Notes:
@@ -66,7 +52,7 @@ Return the properties for a project for the given id.
     "id": 53,
     "properties": {
         "name": "The project name",
-        "short_description": "The short description"
+        "description": "The description"
     }
 }
 ```
