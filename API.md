@@ -14,6 +14,7 @@ Returns the list of projects.
 
 ...
 
+***
 
 ### Read: ~~GET /project/{project}.json~~
 
@@ -21,7 +22,7 @@ Return the properties for a project for the given id.
 
 ...
 
----
+***
 
 ## Tasks
 
