@@ -14,7 +14,34 @@ This API is based on the ideas of the RESTful API.
 
 Returns the list of projects.
 
-...
+``` javascript
+{
+    "type": "FeatureCollection",
+    "features": [{
+        "geometry": {
+            "type": "MultiPolygon",
+            "coordinates": [
+                [
+                    [
+                        [[[[-10.716800237592842, 6.249249636476994], [-10.716388083559112, 6.251156960592158], [...], [-10.716800237592842, 6.249249636476994]]]]
+                    ]
+                ]
+            ]
+        },
+        "type": "Feature",
+        "id": 53,
+        "properties": {
+            "name": "The project name",
+            "short_description": "The short description"
+        }
+    }, {
+    [...]
+}
+```
+
+Notes:
+
+ - Private projects will not appear in this list.
 
 ## ~~Details for a project~~
 
@@ -89,6 +116,10 @@ Params:
 
  - Comment
 
+Note:
+
+The task MUST be locked.
+
 ## ~~Invalidate~~
 
 **PUT** `/project/{project}/task/{task}/invalidate`
@@ -96,6 +127,10 @@ Params:
 Params:
  
  - Comment
+
+Note:
+
+The task MUST be locked.
 
 ## ~~Lock~~
 
