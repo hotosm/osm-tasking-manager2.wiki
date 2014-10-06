@@ -200,6 +200,7 @@ A task may be automatically unlocked after a given amount of time (2 hours).
 **PUT** `/project/{project}/task/{task}/unlock`
 
 Unlocks the given task.
+
 ```json
 {
     "msg": "Task unlocked",
@@ -217,3 +218,14 @@ Params:
 
  - x, y, z: The position (column, row, and zoom) in the web mercator grid. Only valid if the project is in a "grid mode".
  - geom: a GeoJSON encoded polygon geometry to create the task with. Only valid if the project is in a "arbitrary geometries mode".
+
+
+```json
+{
+    "msg": "Task created",
+    "task": {
+        "id": 24
+    },
+    "success": true
+}
+```
