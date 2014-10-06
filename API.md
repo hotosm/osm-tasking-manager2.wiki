@@ -10,7 +10,7 @@ This API is based on the ideas of the RESTful API.
 
 ## ~~List of projects~~
 
-GET /project.json
+**GET** `/project.json`
 
 Returns the list of projects.
 
@@ -18,7 +18,7 @@ Returns the list of projects.
 
 ## ~~Details for a project~~
 
-GET /project/{project}.json
+**GET** `/project/{project}.json`
 
 Return the properties for a project for the given id.
 
@@ -28,7 +28,7 @@ Return the properties for a project for the given id.
 
 ## List of tasks with state and lock status
 
-GET /project/{project}/tasks.json
+**GET** `/project/{project}/tasks.json`
 
 Returns the list of tasks for a project.
 
@@ -77,13 +77,13 @@ Returns the list of tasks for a project.
 
 ## ~~Task details~~
 
-GET /project/{project}/task/{task}.json
+**GET** `/project/{project}/task/{task}.json`
 
 Returns the details informations about a task.
 
 ## ~~Validate~~
 
-PUT /project/{project}/task/{task}/validate
+**PUT** `/project/{project}/task/{task}/validate`
 
 Params:
 
@@ -91,7 +91,7 @@ Params:
 
 ## ~~Invalidate~~
 
-PUT /project/{project}/task/{task}/invalidate
+**PUT** `/project/{project}/task/{task}/invalidate`
 
 Params:
  
@@ -99,20 +99,20 @@ Params:
 
 ## ~~Lock~~
 
-PUT /project/{project}/task/{task}/lock
+**PUT** `/project/{project}/task/{task}/lock`
 
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
 A task may be automatically unlocked after a given amount of time (2 hours).
 
 ## ~~Unlock~~
 
-PUT /project/{project}/task/{task}/unlock
+**PUT** `/project/{project}/task/{task}/unlock`
 
 Unlocks the given task.
 
 ## ~~Create a task~~
 
-POST /project/{project}/task
+**POST** `/project/{project}/task`
 
 Creates a new task in the given project.
 
