@@ -14,6 +14,8 @@ This API is based on the ideas of the RESTful API.
 
 Returns the list of projects.
 
+Response:
+
 ``` json
 [{
     "id": 53,
@@ -35,6 +37,8 @@ Notes:
 **GET** `/project/{project}.json`
 
 Return the properties for a project for the given id.
+
+Response:
 
 ```json
 {
@@ -64,6 +68,8 @@ Return the properties for a project for the given id.
 **GET** `/project/{project}/tasks.json`
 
 Returns the list of tasks for a project.
+
+Response:
 
 ``` json
 {
@@ -115,6 +121,8 @@ Returns the list of tasks for a project.
 
 Returns the details informations about a task.
 
+Response:
+
 ```json
 {
     "geometry": {
@@ -151,6 +159,8 @@ Params:
 
  - Comment
 
+Response:
+
 ```json
 {
     "msg": "Task validated",
@@ -170,6 +180,8 @@ Params:
  
  - Comment
 
+Response:
+
 ```json
 {
     "msg": "Task invalidated",
@@ -188,6 +200,8 @@ The task MUST be locked.
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
 A task may be automatically unlocked after a given amount of time (2 hours).
 
+Response:
+
 ```json
 {
     "msg": "Task locked",
@@ -200,6 +214,8 @@ A task may be automatically unlocked after a given amount of time (2 hours).
 **PUT** `/project/{project}/task/{task}/unlock`
 
 Unlocks the given task.
+
+Response:
 
 ```json
 {
@@ -219,6 +235,7 @@ Params:
  - x, y, z: The position (column, row, and zoom) in the web mercator grid. Only valid if the project is in a "grid mode".
  - geom: a GeoJSON encoded polygon geometry to create the task with. Only valid if the project is in a "arbitrary geometries mode".
 
+Response:
 
 ```json
 {
