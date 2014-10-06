@@ -151,6 +151,13 @@ Params:
 
  - Comment
 
+```json
+{
+    "msg": "Task validated",
+    "success": true
+}
+```
+
 Note:
 
 The task MUST be locked.
@@ -163,6 +170,13 @@ Params:
  
  - Comment
 
+```json
+{
+    "msg": "Task invalidated",
+    "success": true
+}
+```
+
 Note:
 
 The task MUST be locked.
@@ -174,11 +188,24 @@ The task MUST be locked.
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
 A task may be automatically unlocked after a given amount of time (2 hours).
 
+```json
+{
+    "msg": "Task locked",
+    "success": true
+}
+```
+
 ## ~~Unlock~~
 
 **PUT** `/project/{project}/task/{task}/unlock`
 
 Unlocks the given task.
+```json
+{
+    "msg": "Task unlocked",
+    "success": true
+}
+```
 
 ## ~~Create a task~~
 
