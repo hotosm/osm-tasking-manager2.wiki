@@ -104,7 +104,7 @@ Response:
 }
 ```
 
-### Notes
+Notes:
  
  - x, y and zoom: the position of the task is in a mercator grid. May not be available if the task is an arbitrary polygon.
  - state: the current state of the task.
