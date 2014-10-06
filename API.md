@@ -50,6 +50,26 @@ Notes:
 
 Return the properties for a project for the given id.
 
+```json
+{
+    "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+            [
+                [
+                    [[[[-10.716800237592842, 6.249249636476994], [-10.716388083559112, 6.251156960592158], [...], [-10.716800237592842, 6.249249636476994]]]]
+                ]
+            ]
+        ]
+    },
+    "type": "Feature",
+    "id": 53,
+    "properties": {
+        "name": "The project name",
+        "short_description": "The short description"
+    }
+}
+```
 ...
 
 # Tasks
