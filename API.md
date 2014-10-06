@@ -115,6 +115,34 @@ Returns the list of tasks for a project.
 
 Returns the details informations about a task.
 
+```json
+{
+    "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+            [
+                [
+                    [-1.4639282223940357, 12.35878304481958],
+                    [-1.4611816403632567, 12.35878304481958],
+                    [-1.4611816403632567, 12.361465965167433],
+                    [-1.4639282223940357, 12.361465965167433],
+                    [-1.4639282223940357, 12.35878304481958]
+                ]
+            ]
+        ]
+    },
+    "type": "Feature",
+    "id": 53,
+    "properties": {
+        "y": 70071,
+        "x": 65003,
+        "state": 0,
+        "locked": null,
+        "zoom": 17
+    }
+}
+```
+
 ## ~~Validate~~
 
 **PUT** `/project/{project}/task/{task}/validate`
