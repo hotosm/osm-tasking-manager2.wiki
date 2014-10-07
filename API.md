@@ -299,4 +299,5 @@ Response: Status code 200
 Note:
 
 The geometry must be a polygon or multipolygon.
+
 A task can also be created using a position in the mercator grid. See above.
