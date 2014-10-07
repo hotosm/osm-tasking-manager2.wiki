@@ -23,7 +23,7 @@ Let's consider the following roles:
 * App = the 3rd-party web application based on the TM API
 * App Admin = the person who administrates App
 
-Workflow:
+This is the workflow:
 
 1. App Admin creates an OSM user for App
 2. App Admin logs into TM using that OSM user
