@@ -175,6 +175,7 @@ Response:
 Note:
 
 The task MUST be locked.
+
 The comment is optional.
 
 ## ~~Invalidate~~
@@ -202,7 +203,7 @@ Note:
 
 The task MUST be locked.
 
-The comment is *mandatory*.
+The comment is **mandatory**.
 
 ## ~~Lock~~
 
