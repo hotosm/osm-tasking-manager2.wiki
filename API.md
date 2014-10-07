@@ -14,9 +14,7 @@ This API is based on the ideas of the RESTful API.
 
 Returns the list of projects.
 
-Response:
-
-Status code: 200
+Response: Status code: 200
 
 ``` json
 [{
@@ -36,11 +34,11 @@ Notes:
 
 ## ~~Details for a project~~
 
-**GET** `/project/{project}.json`
+**GET** `/project/{project_id}.json`
 
-Return the properties for a project for the given id.
+Return the properties for a project for the given project_id.
 
-Response:
+Response: Status code: 200
 
 ```json
 {
@@ -67,11 +65,11 @@ Response:
 
 ## List of tasks with state and lock status
 
-**GET** `/project/{project}/tasks.json`
+**GET** `/project/{project_id}/tasks.json`
 
 Returns the list of tasks for a project.
 
-Response:
+Response: Status code 200
 
 ``` json
 {
@@ -119,11 +117,11 @@ Notes:
 
 ## ~~Task details~~
 
-**GET** `/project/{project}/task/{task}.json`
+**GET** `/project/{project_id}/task/{task_id}.json`
 
 Returns the details informations about a task.
 
-Response:
+Response: Status code 200
 
 ```json
 {
@@ -155,96 +153,150 @@ Response:
 
 ## ~~Validate~~
 
-**PUT** `/project/{project}/task/{task}/validate`
+**PUT** `/project/{project_id}/task/{task_id}/state`
 
-Params:
+Request body:
 
- - Comment
+```json
+{
+    "state": 3,
+    "comment": "A comment"
+}
+```
 
 Response:
 
 ```json
 {
-    "msg": "Task validated",
-    "success": true
+    "msg": "Task validated"
 }
 ```
 
 Note:
 
 The task MUST be locked.
+The comment is optional.
 
 ## ~~Invalidate~~
 
-**PUT** `/project/{project}/task/{task}/invalidate`
+**PUT** `/project/{project_id}/task/{task_id}/state`
 
-Params:
- 
- - Comment
-
-Response:
+Request body:
 
 ```json
 {
-    "msg": "Task invalidated",
-    "success": true
+    "state": 1,
+    "comment": "A comment"
+}
+```
+
+Response: Status code 200
+
+```json
+{
+    "msg": "Task invalidated"
 }
 ```
 
 Note:
 
 The task MUST be locked.
+The comment is mandatory.
 
 ## ~~Lock~~
 
-**PUT** `/project/{project}/task/{task}/lock`
+**POST** `/project/{project_id}/task/{task_id}/lock`
 
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
 A task may be automatically unlocked after a given amount of time (2 hours).
 
-Response:
+Response: Status code 204
 
 ```json
 {
-    "msg": "Task locked",
-    "success": true
+    "msg": "Task locked"
 }
 ```
 
 ## ~~Unlock~~
 
-**PUT** `/project/{project}/task/{task}/unlock`
+**DELETE** `/project/{project_id}/task/{task_id}/lock`
 
 Unlocks the given task.
 
-Response:
+Response: Status code 204
 
 ```json
 {
-    "msg": "Task unlocked",
-    "success": true
+    "msg": "Task unlocked"
 }
 ```
 
 ## ~~Create a task~~
 
-**POST** `/project/{project}/task`
+**POST** `/project/{project_id}/task`
 
-Creates a new task in the given project.
+Creates a new task in the given project for a position in the mercator grid.
 
-Params:
+Request body:
 
+```json
+{
+    "x": 152,
+    "y": 524,
+    "z": 9
+}
+```
  - x, y, z: The position (column, row, and zoom) in the web mercator grid. Only valid if the project is in a "grid mode".
- - geom: a GeoJSON encoded polygon geometry to create the task with. Only valid if the project is in a "arbitrary geometries mode".
 
-Response:
+Response: Status code 200
 
 ```json
 {
     "msg": "Task created",
     "task": {
         "id": 24
-    },
-    "success": true
+    }
 }
 ```
+
+Note:
+
+A task can also be created using a geometry. See below.
+
+## ~~Create a task~~
+
+**POST** `/project/{project_id}/task`
+
+Creates a new task in the given project using a GeoJSON geometry.
+
+Request body:
+
+```json
+{
+    "type": "MultiPolygon",
+    "coordinates": [
+        [
+           [
+                [[[[-10.716800237592842, 6.249249636476994], [-10.716388083559112, 6.251156960592158], [...], [-10.716800237592842, 6.249249636476994]]]]
+            ]
+        ]
+    ]
+}
+```
+
+Response: Status code 200
+
+```json
+{
+    "msg": "Task created",
+    "task": {
+        "id": 24
+    }
+}
+```
+
+Note:
+
+The geometry must be a polygon or multipolygon.
+A task can also be created using a position in the mercator grid. See above.
