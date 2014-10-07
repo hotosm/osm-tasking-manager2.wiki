@@ -210,7 +210,7 @@ The comment is mandatory.
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
 A task may be automatically unlocked after a given amount of time (2 hours).
 
-Response: Status code 204
+Response: Status code 200
 
 ```json
 {
@@ -224,7 +224,7 @@ Response: Status code 204
 
 Unlocks the given task.
 
-Response: Status code 204
+Response: Status code 200
 
 ```json
 {
