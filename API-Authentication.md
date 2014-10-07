@@ -16,7 +16,7 @@ For the API we need a way to identify the application that sends requests to cha
 
 One way to solve the problem involves using HTTP Basic with tokens.
 
-Roles:
+Let's consider the following roles:
 
 * TM = Tasking Manager
 * TM Admin = the person who administrates TM
@@ -27,5 +27,12 @@ Workflow:
 
 1. App Admin creates an OSM user for App
 2. App Admin logs into TM using that OSM user
-3. App Admin goes to `/osmtm/token` to get a token
+3. App Admin goes to `/osmtm/token` to get a token for OSM user
 4. App Admin configures App to use OSM user + token as HTTP Basic credentials
+
+Note: for security reasons the token created by App Admin will be visible once and only once on the screen. This is also how GitHub does it for "Personal access tokens".
+
+### Implementation details
+
+Tasking Manager already uses an `AuthTktAuthenticationPolicy`. This is to be able to "remember" and "forget" the user identity. For the API a `BasicAuthAuthenticationPolicy` should also be used. To be able to use two authentication policies the [`pyramid_multiauth`](https://github.com/mozilla-services/pyramid_multiauth) package will be used.
+
