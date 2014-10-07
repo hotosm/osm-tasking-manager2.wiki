@@ -210,6 +210,7 @@ The comment is **mandatory**.
 **POST** `/project/{project_id}/task/{task_id}/lock`
 
 Locks the given task. Required prior to mark as done or validate. Other contributors will not be able to change the task state if task is locked.
+
 A task may be automatically unlocked after a given amount of time (2 hours).
 
 Response: Status code 200
