@@ -36,6 +36,16 @@ Note: for security reasons the token created by App Admin will be visible once a
 
 Tasking Manager already uses an `AuthTktAuthenticationPolicy`. This is to be able to "remember" and "forget" the user identity. For the API a `BasicAuthAuthenticationPolicy` should also be used. To be able to use two authentication policies the [`pyramid_multiauth`](https://github.com/mozilla-services/pyramid_multiauth) package will be used. This package provides an authentication policy that proxies to a stack of authentication policies.
 
+### Restrictions
+
+In order to avoid massive unintentional modifications on the Tasking Manager data, the following restrictions could be added for API users:
+
+* Project creation or update should be managed in the Tasking Manager only. The API wouldn't expose any way to create or modify a project. Project creation seems to be too specific to be proposed in an API.
+* When using the API (token based authentication), updates on tasks including task creation would be limited to a given list of projects (not all).
+
+To restrict the list of projects on which a 3rd-party application have the rights to modify tasks, the idea is to associate a project to a list of project managers.
+As a bonus, this list of project managers for a project could be exposed to contributors, and would help users to know who they can contact or refer to in case of questions or problems.
+
 ### Final notes
 
-One advantage of using HTTP Basic is simplicity. The main disadvantage is that the username and password (the token in our case) are sent in the clear with every request. Given the nature of Tasking Manager using HTTP Basic is acceptable. In the future other authentication scheme like [Hawk](https://github.com/hueniverse/hawk/) can be considered.
+One advantage of using HTTP Basic is simplicity. The main disadvantage is that the username and password (the token in our case) are sent in clear with every request. Given the nature of Tasking Manager using HTTP Basic is acceptable. In the future other authentication scheme like [Hawk](https://github.com/hueniverse/hawk/) can be considered.
