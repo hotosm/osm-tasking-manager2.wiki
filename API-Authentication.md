@@ -34,5 +34,5 @@ Note: for security reasons the token created by App Admin will be visible once a
 
 ### Implementation details
 
-Tasking Manager already uses an `AuthTktAuthenticationPolicy`. This is to be able to "remember" and "forget" the user identity. For the API a `BasicAuthAuthenticationPolicy` should also be used. To be able to use two authentication policies the [`pyramid_multiauth`](https://github.com/mozilla-services/pyramid_multiauth) package will be used.
+Tasking Manager already uses an `AuthTktAuthenticationPolicy`. This is to be able to "remember" and "forget" the user identity. For the API a `BasicAuthAuthenticationPolicy` should also be used. To be able to use two authentication policies the [`pyramid_multiauth`](https://github.com/mozilla-services/pyramid_multiauth) package will be used. This package provides an authentication policy that proxies to a stack of authentication policies.
 
