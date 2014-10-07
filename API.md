@@ -10,11 +10,13 @@ This API is based on the ideas of the RESTful API.
 
 ## ~~List of projects~~
 
-**GET** `/project.json`
+**GET** `/projects.json`
 
 Returns the list of projects.
 
 Response:
+
+Status code: 200
 
 ``` json
 [{
