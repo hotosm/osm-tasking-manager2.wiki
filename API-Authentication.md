@@ -27,7 +27,7 @@ Workflow:
 
 1. App Admin creates an OSM user for App
 2. App Admin logs into TM using that OSM user
-3. App Admin goes to `/osmtm/token` to get a token for OSM user
+3. App Admin goes to a specific TM web page to get a token for OSM user
 4. App Admin configures App to use OSM user + token as HTTP Basic credentials
 
 Note: for security reasons the token created by App Admin will be visible once and only once on the screen. This is also how GitHub does it for [Personal access tokens](https://github.com/blog/1509-personal-api-tokens).
