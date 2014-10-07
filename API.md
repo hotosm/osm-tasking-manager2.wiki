@@ -232,7 +232,7 @@ Response: Status code 200
 }
 ```
 
-## ~~Create a task~~
+## ~~Create a task (XYZ)~~
 
 **POST** `/project/{project_id}/task`
 
@@ -264,7 +264,7 @@ Note:
 
 A task can also be created using a geometry. See below.
 
-## ~~Create a task~~
+## ~~Create a task (Geometry)~~
 
 **POST** `/project/{project_id}/task`
 
