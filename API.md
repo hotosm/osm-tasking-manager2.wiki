@@ -8,7 +8,7 @@ This API is based on the ideas of the RESTful API.
 
 # Projects
 
-## ~~List of projects~~
+## List of projects
 
 **GET** `/projects.json`
 
@@ -32,7 +32,7 @@ Notes:
 
  - Private projects will not appear in this list.
 
-## ~~Details for a project~~
+## Details for a project
 
 **GET** `/project/{project_id}.json`
 
