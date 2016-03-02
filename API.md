@@ -31,6 +31,7 @@ Response: Status code: 200
 Notes:
 
  - Private projects will not appear in this list.
+ - The result is paginated (100 items per page)
 
 ## Details for a project
 
