@@ -76,4 +76,4 @@ WSGIRestrictStdin Off
         ErrorLog /var/log/apache2/osmtm-error.log
 </VirtualHost>
 ```
-**Warning:** You also will have to "fix" the path to `production.wsgi` in `production.ini` file. This `production.ini` file is supposed to be next to `production.wsgi` file in `osm-tasking-manager2` folder.
+**Warning:** You also will have to "fix" the path to `production.ini` in `production.wsgi` file. This `production.ini` file is supposed to be next to `production.wsgi` file in `osm-tasking-manager2` folder.
