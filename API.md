@@ -1,4 +1,4 @@
-<b> /!\ work in progress. The ~~strikethrough~~ items are not implemented yet.</b>
+<b> /!\ work in progress. </b>
 
 This page describes the API for the Tasking Manager.
 
@@ -116,7 +116,7 @@ Notes:
   - -1: removed.
  - locked: tells whether the task is currently locked or not.
 
-## ~~Task details~~
+## Task details (not implemented yet)
 
 **GET** `/project/{project_id}/task/{task_id}.json`
 
@@ -152,7 +152,7 @@ Response: Status code 200
 }
 ```
 
-## ~~Validate~~
+## Validate (not implemented yet)
 
 **PUT** `/project/{project_id}/task/{task_id}/state`
 
@@ -179,7 +179,7 @@ The task MUST be locked.
 
 The comment is optional.
 
-## ~~Invalidate~~
+## Invalidate (not implemented yet)
 
 **PUT** `/project/{project_id}/task/{task_id}/state`
 
@@ -206,7 +206,7 @@ The task MUST be locked.
 
 The comment is **mandatory**.
 
-## ~~Lock~~
+## Lock (not implemented yet)
 
 **POST** `/project/{project_id}/task/{task_id}/lock`
 
@@ -222,7 +222,7 @@ Response: Status code 200
 }
 ```
 
-## ~~Unlock~~
+## Unlock (not implemented yet)
 
 **DELETE** `/project/{project_id}/task/{task_id}/lock`
 
@@ -236,7 +236,7 @@ Response: Status code 200
 }
 ```
 
-## ~~Create a task (XYZ)~~
+## Create a task (XYZ) (not implemented yet)
 
 **POST** `/project/{project_id}/task`
 
@@ -268,7 +268,7 @@ Note:
 
 A task can also be created using a geometry. See below.
 
-## ~~Create a task (Geometry)~~
+## Create a task (Geometry) (not implemented yet)
 
 **POST** `/project/{project_id}/task`
 
